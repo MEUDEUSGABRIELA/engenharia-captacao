@@ -1,0 +1,22 @@
+{
+  "data": "2026-12-16",
+  "pilar": "alerta-legal",
+  "segmento": "ambiental",
+  "formato": "carrossel",
+  "tema": "Renovação de licença ambiental tem prazo que começa antes do vencimento",
+  "arquivos": [
+    "01-capa.jpg",
+    "02-tela.jpg",
+    "03-tela.jpg",
+    "04-tela.jpg",
+    "05-tela.jpg",
+    "06-tela.jpg"
+  ],
+  "caracteres_legenda": 1054,
+  "avisos": [
+    "sem arte pronta em data/artes/2026-12-16/ — caiu para a geração em código"
+  ],
+  "achados": [],
+  "publicado": false,
+  "post_id": null
+}
