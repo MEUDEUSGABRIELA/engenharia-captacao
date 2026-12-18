@@ -1,0 +1,22 @@
+{
+  "data": "2026-12-18",
+  "pilar": "erro-caro",
+  "segmento": "sst",
+  "formato": "carrossel",
+  "tema": "EPI entregue sem ficha assinada",
+  "arquivos": [
+    "01-capa.jpg",
+    "02-tela.jpg",
+    "03-tela.jpg",
+    "04-tela.jpg",
+    "05-tela.jpg",
+    "06-tela.jpg"
+  ],
+  "caracteres_legenda": 1013,
+  "avisos": [
+    "sem arte pronta em data/artes/2026-12-18/ — caiu para a geração em código"
+  ],
+  "achados": [],
+  "publicado": false,
+  "post_id": null
+}
