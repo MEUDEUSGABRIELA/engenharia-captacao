@@ -1,0 +1,18 @@
+{
+  "data": "2026-12-23",
+  "pilar": "pergunta",
+  "segmento": "civil",
+  "formato": "estatico",
+  "tema": "Posso levantar mais um pavimento na minha casa?",
+  "arquivos": [
+    "01-capa.jpg"
+  ],
+  "caracteres_legenda": 971,
+  "avisos": [
+    "sem arte pronta em data/artes/2026-12-23/ — caiu para a geração em código",
+    "post sem visual nem foto — a capa saiu só com tipografia"
+  ],
+  "achados": [],
+  "publicado": false,
+  "post_id": null
+}
